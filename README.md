@@ -1,6 +1,6 @@
 # SF Mono Nerd Font
 
-Download [SFMonoNerdFont-Regular.otf] directly.
+Download [SFMonoNerdFont-Regular.otf](https://github.com/ernestchu/sf-mono-nerd-font/raw/refs/heads/main/sf-mono-nerd-font/SFMonoNerdFont-Regular.otf) directly.
 
 Or patch it yourself if you need other font weights/styles
 
